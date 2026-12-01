@@ -1,2 +1,2 @@
-git config --global user.name "Zahmaii"
-git config --global user.email "mzahmy55@mail.com"
+node_modules/
+.env
