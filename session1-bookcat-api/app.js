@@ -12,8 +12,8 @@ app.get('/db-test', async (req, res) => {
       server: 'localhost',
       port: 1433,
       database: 'NPBookstore',
-      user: 'NPBookStore',
-      password: 'NPBookStore',
+      user: '',
+      password: '',
       options: { trustServerCertificate: true },
     });
     const result = await pool.request()
