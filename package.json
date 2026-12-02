@@ -1,5 +1,0 @@
-{
-  "dependencies": {
-    "mssql": "^12.8.4"
-  }
-}
